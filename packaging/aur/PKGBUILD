@@ -9,9 +9,9 @@ license=('MIT')
 depends=('python' 'python-telethon' 'python-rich')
 makedepends=('python-build' 'python-installer' 'python-poetry-core')
 optdepends=('python-cryptg: faster encryption, noticeably speeds up downloads'
-            'python-socks: proxy support (socks4, socks5, http)')
+            'python-python-socks: proxy support (socks4, socks5, http)')
 source=("$pkgname-$pkgver.tar.gz::https://files.pythonhosted.org/packages/source/${pkgname::1}/$pkgname/$pkgname-$pkgver.tar.gz")
-sha256sums=('SKIP')  # run `updpkgsums` after the version is on PyPI
+sha256sums=('f2f58337af9de6d7ef4d344586cc7cfb71dd7764b289d415f50a17f0158e34e3')
 
 build() {
     cd "$pkgname-$pkgver"
