@@ -7,7 +7,7 @@
 **Beautiful TUI / CLI downloader of media from Telegram channels**
 video · photos · music — range selection, progress bars, Windows and Linux
 
-[![PyPI](https://img.shields.io/pypi/v/tgmedia?style=for-the-badge&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/tgmedia/)
+[![PyPI](https://img.shields.io/pypi/v1.0.0/tgmedia?style=for-the-badge&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/tgmedia/)
 [![Python](https://img.shields.io/pypi/pyversions/tgmedia?style=for-the-badge&logo=python&logoColor=white)](https://pypi.org/project/tgmedia/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](https://github.com/badlinuxuser/tgmedia/blob/main/LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-0ea5e9?style=for-the-badge&logo=gnometerminal&logoColor=white)](https://github.com/badlinuxuser/tgmedia/blob/main/docs/installation.md)
