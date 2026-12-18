@@ -1,0 +1,57 @@
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[project]
+name = "tgmedia"
+version = "1.0.0"
+description = "Beautiful TUI/CLI downloader for media (video, photo, music) from Telegram channels, built on Telethon"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "badlinuxuser" }]
+keywords = ["telegram", "telethon", "downloader", "cli", "tui", "rich", "media", "channel"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Communications :: Chat",
+    "Topic :: Multimedia",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "telethon>=1.36",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+fast = ["cryptg"]
+proxy = ["python-socks[asyncio]>=2.4"]
+
+[project.urls]
+Homepage = "https://github.com/badlinuxuser/tgmedia"
+Documentation = "https://github.com/badlinuxuser/tgmedia/tree/main/docs"
+Issues = "https://github.com/badlinuxuser/tgmedia/issues"
+Changelog = "https://github.com/badlinuxuser/tgmedia/blob/main/CHANGELOG.md"
+
+[project.scripts]
+tgmedia = "tgmedia:main"
+
+[tool.poetry]
+packages = [{ include = "tgmedia.py" }]
+include = [
+    { path = "CHANGELOG.md", format = "sdist" },
+    { path = "requirements.txt", format = "sdist" },
+    { path = "docs", format = "sdist" },
+    { path = "packaging", format = "sdist" },
+]

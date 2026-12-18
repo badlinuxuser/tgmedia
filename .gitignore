@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+docs/publishing.md
+
+# Node
+node_modules/
+*.tgz
+
+# Arch / AUR
+packaging/aur/src/
+packaging/aur/pkg/
+packaging/aur/*.tar.gz
+packaging/aur/*.pkg.tar.*
+
+*.session
+*.session-journal
+config.json
+downloads/
+*.part

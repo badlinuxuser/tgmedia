@@ -1,0 +1,172 @@
+<svg class="rich-terminal" viewBox="0 0 1287 733.1999999999999" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Regular"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff") format("woff");
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Bold"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff") format("woff");
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .terminal-2124643140-matrix {
+        font-family: "Fira Code", "DejaVu Sans Mono", Menlo, Consolas, "Courier New", monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-2124643140-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-2124643140-r1 { fill: #c5c8c6;font-weight: bold }
+.terminal-2124643140-r2 { fill: #c5c8c6 }
+.terminal-2124643140-r3 { fill: #68a0b3;font-weight: bold }
+.terminal-2124643140-r4 { fill: #98729f;font-weight: bold }
+.terminal-2124643140-r5 { fill: #98a84b;font-weight: bold }
+.terminal-2124643140-r6 { fill: #868887 }
+.terminal-2124643140-r7 { fill: #cc555a;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-2124643140-clip-terminal">
+      <rect x="0" y="0" width="1267.8" height="682.1999999999999" />
+    </clipPath>
+    <clipPath id="terminal-2124643140-line-0">
+    <rect x="0" y="1.5" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-1">
+    <rect x="0" y="25.9" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-2">
+    <rect x="0" y="50.3" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-3">
+    <rect x="0" y="74.7" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-4">
+    <rect x="0" y="99.1" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-5">
+    <rect x="0" y="123.5" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-6">
+    <rect x="0" y="147.9" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-7">
+    <rect x="0" y="172.3" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-8">
+    <rect x="0" y="196.7" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-9">
+    <rect x="0" y="221.1" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-10">
+    <rect x="0" y="245.5" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-11">
+    <rect x="0" y="269.9" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-12">
+    <rect x="0" y="294.3" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-13">
+    <rect x="0" y="318.7" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-14">
+    <rect x="0" y="343.1" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-15">
+    <rect x="0" y="367.5" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-16">
+    <rect x="0" y="391.9" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-17">
+    <rect x="0" y="416.3" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-18">
+    <rect x="0" y="440.7" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-19">
+    <rect x="0" y="465.1" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-20">
+    <rect x="0" y="489.5" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-21">
+    <rect x="0" y="513.9" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-22">
+    <rect x="0" y="538.3" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-23">
+    <rect x="0" y="562.7" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-24">
+    <rect x="0" y="587.1" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-25">
+    <rect x="0" y="611.5" width="1268.8" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2124643140-line-26">
+    <rect x="0" y="635.9" width="1268.8" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1285" height="731.2" rx="8"/><text class="terminal-2124643140-title" fill="#c5c8c6" text-anchor="middle" x="642" y="27">tgmedia&#160;config</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-2124643140-clip-terminal)">
+    
+    <g class="terminal-2124643140-matrix">
+    <text class="terminal-2124643140-r1" x="0" y="20" textLength="12.2" clip-path="url(#terminal-2124643140-line-0)">$</text><text class="terminal-2124643140-r3" x="24.4" y="20" textLength="231.8" clip-path="url(#terminal-2124643140-line-0)">tgmedia&#160;config&#160;show</text><text class="terminal-2124643140-r2" x="1268.8" y="20" textLength="12.2" clip-path="url(#terminal-2124643140-line-0)">
+</text><text class="terminal-2124643140-r2" x="1268.8" y="44.4" textLength="12.2" clip-path="url(#terminal-2124643140-line-1)">
+</text><text class="terminal-2124643140-r4" x="12.2" y="68.8" textLength="170.8" clip-path="url(#terminal-2124643140-line-2)">Setting&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r4" x="219.6" y="68.8" textLength="390.4" clip-path="url(#terminal-2124643140-line-2)">Value&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r4" x="646.6" y="68.8" textLength="610" clip-path="url(#terminal-2124643140-line-2)">Description&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="68.8" textLength="12.2" clip-path="url(#terminal-2124643140-line-2)">
+</text><text class="terminal-2124643140-r2" x="0" y="93.2" textLength="1268.8" clip-path="url(#terminal-2124643140-line-3)">&#160;━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="93.2" textLength="12.2" clip-path="url(#terminal-2124643140-line-3)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="117.6" textLength="170.8" clip-path="url(#terminal-2124643140-line-4)">api_id&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r5" x="219.6" y="117.6" textLength="73.2" clip-path="url(#terminal-2124643140-line-4)">123456</text><text class="terminal-2124643140-r2" x="646.6" y="117.6" textLength="610" clip-path="url(#terminal-2124643140-line-4)">Telegram&#160;api_id&#160;from&#160;my.telegram.org/apps&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="117.6" textLength="12.2" clip-path="url(#terminal-2124643140-line-4)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="142" textLength="170.8" clip-path="url(#terminal-2124643140-line-5)">api_hash&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r5" x="219.6" y="142" textLength="61" clip-path="url(#terminal-2124643140-line-5)">0123…</text><text class="terminal-2124643140-r2" x="646.6" y="142" textLength="610" clip-path="url(#terminal-2124643140-line-5)">Telegram&#160;api_hash&#160;(32&#160;hex&#160;characters)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="142" textLength="12.2" clip-path="url(#terminal-2124643140-line-5)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="166.4" textLength="170.8" clip-path="url(#terminal-2124643140-line-6)">phone&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r5" x="219.6" y="166.4" textLength="146.4" clip-path="url(#terminal-2124643140-line-6)">+14155550123</text><text class="terminal-2124643140-r2" x="646.6" y="166.4" textLength="610" clip-path="url(#terminal-2124643140-line-6)">Phone&#160;number&#160;used&#160;to&#160;sign&#160;in&#160;(skips&#160;the&#160;question)&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="166.4" textLength="12.2" clip-path="url(#terminal-2124643140-line-6)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="190.8" textLength="170.8" clip-path="url(#terminal-2124643140-line-7)">session&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r5" x="219.6" y="190.8" textLength="170.8" clip-path="url(#terminal-2124643140-line-7)">~/.tg/personal</text><text class="terminal-2124643140-r2" x="646.6" y="190.8" textLength="610" clip-path="url(#terminal-2124643140-line-7)">Session&#160;file:&#160;a&#160;bare&#160;name&#160;(kept&#160;in&#160;the&#160;config&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="190.8" textLength="12.2" clip-path="url(#terminal-2124643140-line-7)">
+</text><text class="terminal-2124643140-r2" x="646.6" y="215.2" textLength="610" clip-path="url(#terminal-2124643140-line-8)">folder)&#160;or&#160;a&#160;path&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="215.2" textLength="12.2" clip-path="url(#terminal-2124643140-line-8)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="239.6" textLength="170.8" clip-path="url(#terminal-2124643140-line-9)">delete_session</text><text class="terminal-2124643140-r5" x="219.6" y="239.6" textLength="24.4" clip-path="url(#terminal-2124643140-line-9)">on</text><text class="terminal-2124643140-r2" x="646.6" y="239.6" textLength="610" clip-path="url(#terminal-2124643140-line-9)">Delete&#160;the&#160;session&#160;file&#160;when&#160;tgmedia&#160;finishes&#160;(you</text><text class="terminal-2124643140-r2" x="1268.8" y="239.6" textLength="12.2" clip-path="url(#terminal-2124643140-line-9)">
+</text><text class="terminal-2124643140-r2" x="646.6" y="264" textLength="610" clip-path="url(#terminal-2124643140-line-10)">will&#160;sign&#160;in&#160;again&#160;next&#160;time)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="264" textLength="12.2" clip-path="url(#terminal-2124643140-line-10)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="288.4" textLength="170.8" clip-path="url(#terminal-2124643140-line-11)">revoke_session</text><text class="terminal-2124643140-r6" x="219.6" y="288.4" textLength="36.6" clip-path="url(#terminal-2124643140-line-11)">off</text><text class="terminal-2124643140-r6" x="268.4" y="288.4" textLength="109.8" clip-path="url(#terminal-2124643140-line-11)">(default)</text><text class="terminal-2124643140-r2" x="646.6" y="288.4" textLength="610" clip-path="url(#terminal-2124643140-line-11)">With&#160;delete_session:&#160;also&#160;end&#160;the&#160;session&#160;on&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="288.4" textLength="12.2" clip-path="url(#terminal-2124643140-line-11)">
+</text><text class="terminal-2124643140-r2" x="646.6" y="312.8" textLength="610" clip-path="url(#terminal-2124643140-line-12)">Telegram&#x27;s&#160;side&#160;(Settings&#160;&gt;&#160;Devices)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="312.8" textLength="12.2" clip-path="url(#terminal-2124643140-line-12)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="337.2" textLength="170.8" clip-path="url(#terminal-2124643140-line-13)">download_dir&#160;&#160;</text><text class="terminal-2124643140-r5" x="219.6" y="337.2" textLength="207.4" clip-path="url(#terminal-2124643140-line-13)">~/Videos/telegram</text><text class="terminal-2124643140-r2" x="646.6" y="337.2" textLength="610" clip-path="url(#terminal-2124643140-line-13)">Default&#160;download&#160;folder&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="337.2" textLength="12.2" clip-path="url(#terminal-2124643140-line-13)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="361.6" textLength="170.8" clip-path="url(#terminal-2124643140-line-14)">default_type&#160;&#160;</text><text class="terminal-2124643140-r5" x="219.6" y="361.6" textLength="61" clip-path="url(#terminal-2124643140-line-14)">video</text><text class="terminal-2124643140-r2" x="646.6" y="361.6" textLength="610" clip-path="url(#terminal-2124643140-line-14)">Preselected&#160;media&#160;type&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="361.6" textLength="12.2" clip-path="url(#terminal-2124643140-line-14)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="386" textLength="170.8" clip-path="url(#terminal-2124643140-line-15)">jobs&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r5" x="219.6" y="386" textLength="12.2" clip-path="url(#terminal-2124643140-line-15)">5</text><text class="terminal-2124643140-r2" x="646.6" y="386" textLength="610" clip-path="url(#terminal-2124643140-line-15)">Parallel&#160;downloads&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="386" textLength="12.2" clip-path="url(#terminal-2124643140-line-15)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="410.4" textLength="170.8" clip-path="url(#terminal-2124643140-line-16)">retries&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r6" x="219.6" y="410.4" textLength="12.2" clip-path="url(#terminal-2124643140-line-16)">3</text><text class="terminal-2124643140-r6" x="244" y="410.4" textLength="109.8" clip-path="url(#terminal-2124643140-line-16)">(default)</text><text class="terminal-2124643140-r2" x="646.6" y="410.4" textLength="610" clip-path="url(#terminal-2124643140-line-16)">Attempts&#160;per&#160;file&#160;before&#160;giving&#160;up&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="410.4" textLength="12.2" clip-path="url(#terminal-2124643140-line-16)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="434.8" textLength="170.8" clip-path="url(#terminal-2124643140-line-17)">skip_existing&#160;</text><text class="terminal-2124643140-r6" x="219.6" y="434.8" textLength="24.4" clip-path="url(#terminal-2124643140-line-17)">on</text><text class="terminal-2124643140-r6" x="256.2" y="434.8" textLength="109.8" clip-path="url(#terminal-2124643140-line-17)">(default)</text><text class="terminal-2124643140-r2" x="646.6" y="434.8" textLength="610" clip-path="url(#terminal-2124643140-line-17)">Skip&#160;files&#160;that&#160;are&#160;already&#160;downloaded&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="434.8" textLength="12.2" clip-path="url(#terminal-2124643140-line-17)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="459.2" textLength="170.8" clip-path="url(#terminal-2124643140-line-18)">confirm&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r6" x="219.6" y="459.2" textLength="24.4" clip-path="url(#terminal-2124643140-line-18)">on</text><text class="terminal-2124643140-r6" x="256.2" y="459.2" textLength="109.8" clip-path="url(#terminal-2124643140-line-18)">(default)</text><text class="terminal-2124643140-r2" x="646.6" y="459.2" textLength="610" clip-path="url(#terminal-2124643140-line-18)">Ask&#160;for&#160;confirmation&#160;before&#160;downloading&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="459.2" textLength="12.2" clip-path="url(#terminal-2124643140-line-18)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="483.6" textLength="170.8" clip-path="url(#terminal-2124643140-line-19)">banner&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r6" x="219.6" y="483.6" textLength="24.4" clip-path="url(#terminal-2124643140-line-19)">on</text><text class="terminal-2124643140-r6" x="256.2" y="483.6" textLength="109.8" clip-path="url(#terminal-2124643140-line-19)">(default)</text><text class="terminal-2124643140-r2" x="646.6" y="483.6" textLength="610" clip-path="url(#terminal-2124643140-line-19)">Show&#160;the&#160;logo&#160;on&#160;start&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="483.6" textLength="12.2" clip-path="url(#terminal-2124643140-line-19)">
+</text><text class="terminal-2124643140-r3" x="12.2" y="508" textLength="170.8" clip-path="url(#terminal-2124643140-line-20)">proxy&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r5" x="219.6" y="508" textLength="390.4" clip-path="url(#terminal-2124643140-line-20)">socks5://user:***@127.0.0.1:1080</text><text class="terminal-2124643140-r2" x="646.6" y="508" textLength="610" clip-path="url(#terminal-2124643140-line-20)">Proxy&#160;URL&#160;(needs&#160;the&#160;&#x27;proxy&#x27;&#160;extra)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2124643140-r2" x="1268.8" y="508" textLength="12.2" clip-path="url(#terminal-2124643140-line-20)">
+</text><text class="terminal-2124643140-r2" x="1268.8" y="532.4" textLength="12.2" clip-path="url(#terminal-2124643140-line-21)">
+</text><text class="terminal-2124643140-r6" x="0" y="556.8" textLength="463.6" clip-path="url(#terminal-2124643140-line-22)">/home/user/.config/tgmedia/config.json</text><text class="terminal-2124643140-r2" x="1268.8" y="556.8" textLength="12.2" clip-path="url(#terminal-2124643140-line-22)">
+</text><text class="terminal-2124643140-r2" x="1268.8" y="581.2" textLength="12.2" clip-path="url(#terminal-2124643140-line-23)">
+</text><text class="terminal-2124643140-r1" x="0" y="605.6" textLength="12.2" clip-path="url(#terminal-2124643140-line-24)">$</text><text class="terminal-2124643140-r3" x="24.4" y="605.6" textLength="439.2" clip-path="url(#terminal-2124643140-line-24)">tgmedia&#160;config&#160;set&#160;delete_session&#160;on</text><text class="terminal-2124643140-r2" x="1268.8" y="605.6" textLength="12.2" clip-path="url(#terminal-2124643140-line-24)">
+</text><text class="terminal-2124643140-r5" x="0" y="630" textLength="12.2" clip-path="url(#terminal-2124643140-line-25)">✔</text><text class="terminal-2124643140-r2" x="12.2" y="630" textLength="219.6" clip-path="url(#terminal-2124643140-line-25)">&#160;delete_session&#160;=&#160;</text><text class="terminal-2124643140-r5" x="231.8" y="630" textLength="24.4" clip-path="url(#terminal-2124643140-line-25)">on</text><text class="terminal-2124643140-r2" x="1268.8" y="630" textLength="12.2" clip-path="url(#terminal-2124643140-line-25)">
+</text><text class="terminal-2124643140-r1" x="0" y="654.4" textLength="12.2" clip-path="url(#terminal-2124643140-line-26)">$</text><text class="terminal-2124643140-r3" x="24.4" y="654.4" textLength="317.2" clip-path="url(#terminal-2124643140-line-26)">tgmedia&#160;config&#160;set&#160;jobs&#160;99</text><text class="terminal-2124643140-r2" x="1268.8" y="654.4" textLength="12.2" clip-path="url(#terminal-2124643140-line-26)">
+</text><text class="terminal-2124643140-r7" x="0" y="678.8" textLength="378.2" clip-path="url(#terminal-2124643140-line-27)">✖&#160;jobs&#160;must&#160;be&#160;between&#160;1&#160;and&#160;16</text><text class="terminal-2124643140-r2" x="1268.8" y="678.8" textLength="12.2" clip-path="url(#terminal-2124643140-line-27)">
+</text>
+    </g>
+    </g>
+</svg>

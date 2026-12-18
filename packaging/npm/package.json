@@ -1,0 +1,35 @@
+{
+  "name": "tgmedia",
+  "version": "1.0.0",
+  "description": "Beautiful TUI/CLI downloader for Telegram channel media (video, photo, music). Launcher for the Python package tgmedia.",
+  "bin": {
+    "tgmedia": "bin/tgmedia.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "telegram",
+    "telethon",
+    "downloader",
+    "cli",
+    "tui",
+    "media"
+  ],
+  "author": "badlinuxuser",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/badlinuxuser/tgmedia.git",
+    "directory": "packaging/npm"
+  },
+  "homepage": "https://github.com/badlinuxuser/tgmedia#readme",
+  "bugs": {
+    "url": "https://github.com/badlinuxuser/tgmedia/issues"
+  }
+}
