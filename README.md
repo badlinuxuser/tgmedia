@@ -1,9 +1,11 @@
 <div align="center">
 
+**English** · [Русский](https://github.com/badlinuxuser/tgmedia/blob/main/README.ru.md)
+
 # tgmedia
 
-**Красивый TUI / CLI загрузчик медиа из Telegram-каналов**
-видео · фото · музыка — выбор диапазонов, прогресс-бары, Windows и Linux
+**Beautiful TUI / CLI downloader of media from Telegram channels**
+video · photos · music — range selection, progress bars, Windows and Linux
 
 [![PyPI](https://img.shields.io/pypi/v/tgmedia?style=for-the-badge&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/tgmedia/)
 [![Python](https://img.shields.io/pypi/pyversions/tgmedia?style=for-the-badge&logo=python&logoColor=white)](https://pypi.org/project/tgmedia/)
@@ -24,114 +26,113 @@
 
 ---
 
-## Возможности
+## Features
 
-- **Пошаговый TUI**: папка → ссылка на канал → тип медиа → вход в аккаунт → сканирование → выбор → загрузка.
-- **CLI-режим** для скриптов и автоматизации: все параметры можно передать аргументами.
-- **Три типа медиа**: видео, фото, музыка.
-- **Нумерация от старого к новому** и ссылка на каждое сообщение; список ссылок можно сохранить в файл.
-- **Гибкий выбор**: любой промежуток `FROM-TO` (например `10-50`), несколько промежутков и номеров через запятую, открытые диапазоны (`200-`, `-30`) и `all`. Подсказки в интерфейсе подстраиваются под число найденных файлов.
-- **Красивый прогресс**: общий и пофайловый, скорость, оставшееся время, цветной вывод.
-- **Надёжная загрузка**: параллельность (`-j`), повторы, обработка FloodWait, пропуск уже скачанного, `*.part` для недокачанного.
-- **Настройки в одном месте**: команда `tgmedia config` (меню или `set/get/unset`) - `api_id`, `api_hash`, телефон, путь к файлу сессии, удалять ли сессию после работы, папка загрузки, число потоков, прокси и другое.
-- **Windows и Linux**, одна и та же команда `tgmedia`.
+- **Step-by-step TUI**: folder → channel link → media type → account login → scan → selection → download.
+- **CLI mode** for scripts and automation: every option can be passed as an argument.
+- **Three media types**: video, photos, music.
+- **Numbering from oldest to newest** and a link to each message; the list of links can be saved to a file.
+- **Flexible selection**: any `FROM-TO` range (e.g. `10-50`), multiple ranges and numbers separated by commas, open ranges (`200-`, `-30`) and `all`. The interactive hints adapt to the number of files found.
+- **Beautiful progress**: overall and per-file, speed, remaining time, colored output.
+- **Reliable downloads**: concurrency (`-j`), retries, FloodWait handling, skipping already downloaded files, `*.part` for incomplete downloads.
+- **Settings in one place**: the `tgmedia config` command (menu or `set/get/unset`) — `api_id`, `api_hash`, phone, session file path, whether to delete the session after use, download folder, thread count, proxy and more.
+- **Windows and Linux**, the same `tgmedia` command on both.
 
-## Установка
+## Installation
 
 ```bash
-pipx install tgmedia            # рекомендуется (изолированное окружение)
-pipx install "tgmedia[proxy]"   # то же + поддержка прокси
-# или
+pipx install tgmedia            # recommended (isolated environment)
+pipx install "tgmedia[proxy]"   # same + proxy support
+# or
 python -m pip install --user tgmedia
-python -m pip install cryptg    # необязательно: ускоряет загрузку
+python -m pip install cryptg    # optional: speeds up downloads
 ```
 
-| Способ | Команда |
+| Method | Command |
 |---|---|
 | PyPI | `pipx install tgmedia` |
 | Arch Linux (AUR) | `yay -S tgmedia` |
-| npm (лаунчер, нужен Python) | `npm install -g tgmedia` |
-| Из исходников | `git clone https://github.com/badlinuxuser/tgmedia && cd tgmedia && poetry install` (или `pip install .`) |
+| npm (launcher, requires Python) | `npm install -g tgmedia` |
+| From source | `git clone https://github.com/badlinuxuser/tgmedia && cd tgmedia && poetry install` (or `pip install .`) |
 
-Подробнее: [docs/installation.md](https://github.com/badlinuxuser/tgmedia/blob/main/docs/installation.md).
+More details: [docs/installation.md](https://github.com/badlinuxuser/tgmedia/blob/main/docs/installation.md).
 
-> Для работы нужны `api_id` и `api_hash` с <https://my.telegram.org/apps>. Утилита спросит их при первом запуске и сохранит локально.
-> Всё можно настроить заранее: `tgmedia config` (см. [Настройки](https://github.com/badlinuxuser/tgmedia/blob/main/docs/configuration.md)).
+> You need an `api_id` and `api_hash` from <https://my.telegram.org/apps>. The tool asks for them on first run and stores them locally.
+> Everything can be configured in advance with `tgmedia config` (see [Configuration](https://github.com/badlinuxuser/tgmedia/blob/main/docs/configuration.md)).
 
-## Быстрый старт
+## Quick start
 
 ```bash
-tgmedia                                   # интерактивный режим
+tgmedia                                   # interactive mode
 ```
 
 ```bash
-# CLI-режим
+# CLI mode
 tgmedia -c https://t.me/channel -t video -o ./videos -s 10-50,120-180 -j 4 -y
 
-# только список со ссылками (ничего не скачивается)
+# only list links (nothing is downloaded)
 tgmedia -c @channel -t music -o ./music --list-only
 
-# забыть сохранённую сессию
+# forget the saved session
 tgmedia --logout
 ```
 
-### Настройки
+### Configuration
 
 ```bash
-tgmedia config                          # интерактивное меню
-tgmedia config set api_id 123456        # или одной командой
-tgmedia config set delete_session on    # удалять файл сессии после работы
+tgmedia config                          # interactive menu
+tgmedia config set api_id 123456        # or with a single command
+tgmedia config set delete_session on    # delete the session file after use
 tgmedia config show
 ```
 
 <img src="https://raw.githubusercontent.com/badlinuxuser/tgmedia/main/docs/assets/config.svg" alt="tgmedia config" width="820">
 
-Приоритет: флаги > переменные окружения > `config.json` > значения по умолчанию.
-Подробности и список параметров: [docs/configuration.md](https://github.com/badlinuxuser/tgmedia/blob/main/docs/configuration.md).
+Priority: flags > environment variables > `config.json` > defaults.
+Details and the full list of options: [docs/configuration.md](https://github.com/badlinuxuser/tgmedia/blob/main/docs/configuration.md).
 
-### Синтаксис выбора
+### Selection syntax
 
-| Ввод | Что скачается |
+| Input | What gets downloaded |
 |---|---|
-| `FROM-TO` | любой промежуток, обе границы включены (например `10-50`) |
-| `10-50, 120-180, 7` | любое сочетание промежутков и номеров через запятую |
-| `FROM-` | от номера и до самого нового (например `200-`) |
-| `-TO` | с первого по указанный (например `-30` - 30 самых старых) |
-| `all` | всё найденное |
+| `FROM-TO` | any range, both bounds inclusive (e.g. `10-50`) |
+| `10-50, 120-180, 7` | any combination of ranges and numbers separated by commas |
+| `FROM-` | from the given number up to the newest (e.g. `200-`) |
+| `-TO` | from the first up to the given number (e.g. `-30` — the 30 oldest) |
+| `all` | everything found |
 
-Во время выбора доступны команды `list` (вся таблица со ссылками), `links` (сохранить ссылки в файл) и `q` (выход).
+While choosing, the commands `list` (full table with links), `links` (save links to a file) and `q` (quit) are available.
 
-## Разработка
+## Development
 
-Сборочное ядро - [Poetry](https://python-poetry.org/) (`poetry-core`).
+The build backend is [Poetry](https://python-poetry.org/) (`poetry-core`).
 
 ```bash
 git clone https://github.com/badlinuxuser/tgmedia && cd tgmedia
-poetry install                 # окружение + зависимости
-poetry run tgmedia --help      # запуск из исходников
-poetry build                   # dist/*.whl и dist/*.tar.gz
+poetry install                 # environment + dependencies
+poetry run tgmedia --help      # run from source
+poetry build                   # dist/*.whl and dist/*.tar.gz
 ```
 
-## Документация
+## Documentation
 
-| Раздел | О чём |
+| Section | What it covers |
 |---|---|
-| [Установка](https://github.com/badlinuxuser/tgmedia/blob/main/docs/installation.md) | pip, pipx, AUR, npm, Windows, `api_id` |
-| [Использование](https://github.com/badlinuxuser/tgmedia/blob/main/docs/usage.md) | пошагово по интерактивному режиму |
-| [Настройки](https://github.com/badlinuxuser/tgmedia/blob/main/docs/configuration.md) | `tgmedia config`: все параметры, сессия, прокси, приоритеты |
-| [CLI-справочник](https://github.com/badlinuxuser/tgmedia/blob/main/docs/cli-reference.md) | все опции, коды возврата, примеры |
-| [Синтаксис выбора](https://github.com/badlinuxuser/tgmedia/blob/main/docs/selection-syntax.md) | диапазоны и ошибки |
-| [Как это работает](https://github.com/badlinuxuser/tgmedia/blob/main/docs/how-it-works.md) | сканирование, имена файлов, повторы |
-| [Проблемы и FAQ](https://github.com/badlinuxuser/tgmedia/blob/main/docs/troubleshooting.md) | FloodWait, закрытые каналы, скорость |
-| [Публикация](https://github.com/badlinuxuser/tgmedia/blob/main/docs/publishing.md) | релиз на PyPI, npm и AUR |
+| [Installation](https://github.com/badlinuxuser/tgmedia/blob/main/docs/installation.md) | pip, pipx, AUR, npm, Windows, `api_id` |
+| [Usage](https://github.com/badlinuxuser/tgmedia/blob/main/docs/usage.md) | step-by-step walkthrough of interactive mode |
+| [Configuration](https://github.com/badlinuxuser/tgmedia/blob/main/docs/configuration.md) | `tgmedia config`: all options, session, proxy, priorities |
+| [CLI reference](https://github.com/badlinuxuser/tgmedia/blob/main/docs/cli-reference.md) | all options, exit codes, examples |
+| [Selection syntax](https://github.com/badlinuxuser/tgmedia/blob/main/docs/selection-syntax.md) | ranges and errors |
+| [How it works](https://github.com/badlinuxuser/tgmedia/blob/main/docs/how-it-works.md) | scanning, file names, retries |
+| [Troubleshooting & FAQ](https://github.com/badlinuxuser/tgmedia/blob/main/docs/troubleshooting.md) | FloodWait, private channels, speed |
 
-## Ответственное использование
+## Responsible use
 
-Утилита работает от имени вашего аккаунта через официальный API Telegram (Telethon). Скачивайте только тот контент,
-на который у вас есть права, соблюдайте [условия использования Telegram](https://telegram.org/tos) и авторское право.
-Не ставьте слишком большое значение `-j`: Telegram может временно ограничить аккаунт (FloodWait).
-Файлы `*.session` дают полный доступ к аккаунту — никому их не передавайте и не коммитьте в git.
+The tool works on behalf of your account through the official Telegram API (Telethon). Download only content
+you have the rights to, and respect the [Telegram Terms of Service](https://telegram.org/tos) and copyright law.
+Do not set `-j` too high: Telegram may temporarily restrict your account (FloodWait).
+`*.session` files grant full access to your account — never share them or commit them to git.
 
-## Лицензия
+## License
 
 [MIT](https://github.com/badlinuxuser/tgmedia/blob/main/LICENSE) © 2026 badlinuxuser
